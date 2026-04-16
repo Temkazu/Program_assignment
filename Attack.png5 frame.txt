@@ -1,0 +1,6 @@
+Attack.png:5 frame
+Bite.png:11 frame
+Dead.png:5 frame
+Hurt.png:3 frame
+Idle.png:8 frame
+Run.png:7 frame
