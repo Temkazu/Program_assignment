@@ -12,12 +12,19 @@
                 "BUILD_MODE=DEBUG"
             ],
             "windows": {
-                "command": "C:/raylib/w64devkit/bin/mingw32-make.exe",
+                "command": "g++",
                 "args": [
-                    "RAYLIB_PATH=C:/raylib/raylib",
-                    "PROJECT_NAME=${fileBasenameNoExtension}",
-                    "OBJS=src/*.cpp",
-                    "BUILD_MODE=DEBUG"
+                    "-o",
+                    "game",
+                    "src/*.cpp",
+                    "-IC:/raylib/raylib/include",
+                    "-LC:/raylib/raylib/lib",
+                    "-lraylib",
+                    "-lopengl32",
+                    "-lgdi32",
+                    "-lwinmm",
+                    "-std=c++17",
+                    "-g"
                 ]
             },
             "osx": {
@@ -53,11 +60,19 @@
                 "PLATFORM=PLATFORM_DESKTOP"
             ],
             "windows": {
-                "command": "C:/raylib/w64devkit/bin/mingw32-make.exe",
+                "command": "g++",
                 "args": [
-                    "RAYLIB_PATH=C:/raylib/raylib",
-                    "PROJECT_NAME=${fileBasenameNoExtension}",
-                    "OBJS=src/*.cpp"
+                    "-o",
+                    "game",
+                    "src/*.cpp",
+                    "-IC:/raylib/raylib/include",
+                    "-LC:/raylib/raylib/lib",
+                    "-lraylib",
+                    "-lopengl32",
+                    "-lgdi32",
+                    "-lwinmm",
+                    "-std=c++17",
+                    "-O2"
                 ]
             },
             "osx": {
@@ -82,7 +97,7 @@
                 "kind": "build",
                 "isDefault": false
             },
-            "detail": "compiler: C:\\raylib\\w64devkit\\bin\\g++.exe"
+            "detail": "compiler: g++"
         }
     ]
 }
